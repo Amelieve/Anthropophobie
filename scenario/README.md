@@ -61,7 +61,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 |  Aucun (possibilitée d'appuyer sur un bouton précis pour sauter la cinematique)  |  Animation des personnages ligotés avec bombe   |  Musique stridente avec cri et respiration   | Lancement du premier mini jeu |
 
 
-## Scène #3 : Chambre des chutes
+## Scène #3 : Chambre des chutes (Mini jeu)
  
 ![](https://img.itch.zone/aW1nLzIyMDY4NjI2LnBuZw==/original/g2F1pB.png)
 
@@ -74,8 +74,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 
 **Ce que l’interacteur entend :**
-- Le chant des oiseaux.
-- Le grincement de la porte qui balotte un peu.
+- Les bruits de pas sur les tuiles que les personnage des joueurs produisent.
+- Le grondement des tuiles tout juste avant qu'elles tombent.
+- Le bruit des tuiles lorsqu'elles touchent le sol très bas hors de l'écran (5 secondes après qu'elles soient tombées)
 
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
@@ -110,25 +111,29 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 |  Fin du mini jeu & joueur éliminé  |  Personnage perds une vie sur la bombe   |  Musique stridente avec respiration et bruit de bip  |  Le joueur concerné est illiminé du jeu   |
 
 
-## Scène #5 : Jeu multijoueur - Exploration donjon
+## Scène #5 : Exploration donjon (Mini jeu)
 ![](https://img.freepik.com/photos-premium/murs-donjon-medieval-briques-pierre-torches-murs-portes-prison_159446-1628.jpg)
  
 **Ce que l’interacteur voit :**
-- Donjon sombre
-- Personnage avec bombes
- 
+- Donjon sombre (On ne peut pas voir l'entièreté de la carte)
+- Une caméra commune pour tout les joueurs vue de haut
+- Personnages avec bombes
+- Qu'une très petite partie de l'écran est éclairée.à
+- Les personnages ont tous une petite lanterne qui illumine leurs allentours
+- Les joueurs peuvent trouver des torches murales éteintes qu'ils peuvent allumer à la colision avec leur torche.
+- Le compteur de temps est invisible dans ce mini jeu mais il utilise le même son que celui dans les autres mini jeux. Le joueur peut donc comprendre qu'il est etout de même appliqué mais il ne peut pas garder un oeil sur celui-ci. Il ne s'affiche qu'au début du mini jeu, son oppacité descend drastiquement vite après 5 secondes du départ du mini jeu.
 
 **Ce que l’interacteur entend :**
-- Musique stressante
-- Bruit de pas
-- Respiration forte
+- Bruits de courant d'air et bruits sourds
+- Bruit de pas et respiration forte des personnages
+- Un décompte qui indique aux joueurs le temps restant au mini jeu
 
- 
+ <!-- À TERMINER
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
-|  Pousse le JoyStick   |   Les joueurs se déplacent dans le donjon  |  Nous voyons le joueur avancés  |  Bruit de pas   |    |
-
+|  Pousse le JoyStick   |   Les joueurs se déplacent dans le donjon  |  Nous voyons le joueur avancer  |  Bruits de pas   |    |
+-->
 
 
 ## Scène #6 : Menu de victoire / fin
