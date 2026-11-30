@@ -38,7 +38,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
-|  Appuie   |   Tout le monde appuie en même temps sur la bouton indiqué  |  Le premier mini jeu se lance   |  Bruit de bip   |  Unity charge un mini-jeu aléatoire d'une liste   |
+|  Tout le monde appuie en même temps sur la bouton indiqué   |  Le menu attends que les joueurs appuient sur un bouton simulatanément pour commencer les jeux  |  La demande d'entrée de controle disparait et l'écran fade au noir   |  Bruit lourd et grave, bruits de chaines, bip des bombes crescendo jusqu'à arrêter lorsque l'écran est complètement noir   |  Unity charge un mini-jeu aléatoire d'une liste   |
 
 
 ## Scène #2 : Cinématique de départ
@@ -107,7 +107,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ### Tableau des automatisations
 | Déclenchement | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- |
-|  Fin du mini jeu & joueur éliminé  |  Personnage perds une vie sur la bombe   |  Musique stridente avec respiration et bruit de bip  |  Aucun   |
+|  Fin du mini jeu & joueur éliminé  |  Personnage perds une vie sur la bombe   |  Musique stridente avec respiration et bruit de bip  |  Le joueur concerné est illiminé du jeu   |
 
 
 ## Scène #5 : Jeu multijoueur - Exploration donjon
