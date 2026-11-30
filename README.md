@@ -32,8 +32,8 @@ Le jeu reste similaire que ce soit 2, 3 ou 4 joueurs avec le principe d'élimina
 
 Pour commencer, les joueurs sont directements plongés dans l'univers du jeu grâce aux lumières rouges, à une trame sonore jouant dans le studio et l'interface du menu de départ qui expose le joueur à l'horreur de ce jeu avec une scène troublante des personages jouables torturés.
 
-Ensuite, le timbre du jeu est très sombre et désagréable. Il n'y a pas de musique mélodique, uniquement de l'ambiance sonore.
+Ensuite, le timbre du jeu est très sombre et désagréable. L'ambiance sonore est stridente et épeurante avec des bruits de respirations et des bombes. Cela rend les joueurs mal à l'aise pendant leur expériene.
 
-De plus, l'esthétique visuelle se permet de devenir très violent et épouventable.
+De plus, l'esthétique visuelle se permet de devenir très violente et épouventable en aillant quasiment aucune censure face au cinématique donc les joueurs sont exposés à tout.
  
-Pour finir, le jeu cherche à plaire à une clientèle différente de la majoritée des installations intéractives.
+Pour finir, le jeu cherche à plaire à une clientèle mature qui n'est pas affecté par le "gore" et qui est prêt à trahir ses amis pour la victoire.
