@@ -43,7 +43,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #2 : Cinématique de départ
 
-![](../media/image/menu.png)
+![](../media/image/image_main-menu.png)
 
 **Ce que l’interacteur voit :**
 - Donjon sombre
@@ -67,11 +67,12 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 **Ce que l’interacteur voit :**
 - Les personnages que les joueurs pilotent sont disposés au quatre coins d'une salle miteuse. Le plancher est composé de tuiles noires et blanches.
+- La caméra est commune et positionnée en perspective du niveau comme l'image illustré au dessus.
 - La vie des joueurs est présente lorsque le mini jeu commence mais elle disparait au moment que les joueurs gagnent contrôle de leur personnage.
 - Une petite animation en 3 images qui se bouclent est affichée et elle signale aux joueurs qu'ils se serviront de leur joystick dans ce mini-jeu.
 - Un compteur de 3 se fait au milieu de l'écran pour signifier que le mini jeu est sur le point de démarer.
 
-<!--       !!!!!! À TERMINER !!!!!
+
 **Ce que l’interacteur entend :**
 - Le chant des oiseaux.
 - Le grincement de la porte qui balotte un peu.
@@ -79,8 +80,15 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
-|  Appuie   |   Le joueur vainceur doit appuyer sur un boutton pour recommencer le jeu  |  L'écran devient de plus en plus blanc jusqu'à revenir au menu de départ   |  Chants en coeur qui montent en crescendo   |  Unity charge la scène de départ et l'affiche dès que la transition se termine   |
--->
+|  Poussage et Tirage du *joystick*   |  Les joueurs doivent guider leur personnages sur les tuiles qui ne tremblent pas  |  Les personnages se déplacent en fontion des entrés de *joystick*   |  Bruits de pas des personnages qui courent d'une tuile à l'autre   |  Les joueurs qui échouent perdent automatiquement une vie sur leur compteur de vie au coin de l'écran   |
+| Appui de la gachette droite | Le joueur peut pousser devant soit (les autres joueurs) | Un joueur qui pousse devant lui crée un petite zone d'effet très visible dans laquelle le modèle 3D tends ses bras | bruit de vent si le joueur qui pousse pousse dans le vide. Bruit de coup de poing cartoon si le joueur connecte sa zone à un autre joueur | le personnage du joueur poussé prends un recul considérable vers la direction poussée |
+
+### Tableau des automatisations
+| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
+| -- | -- | -- | -- |
+|  Le début du mini jeu est déclenché après un décompte sur 3  |  Un décompte de 30 secondes au haut de l'écran   |  Son du compteur à chaque seconde qui s'écoule. Chaque tuile qui tombe doit trembler avant de tomber et ces deux événements font un bruit différent   | Le jeu fige à la fin du compteur et les vies restantes des personnages s'agrandissent pour nous montrer le changement si il a eu lieu. Ensuite, le prochain mini-jeu est lancé. |
+
+
 
 ## Scène #4 : Cinématique joueur éliminé
 
