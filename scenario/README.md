@@ -27,8 +27,8 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 **Ce que l’interacteur voit :**
 - Titre du projet
-- Indication du bouton à appuyé
-- Fond d'écran avec personnages ligotés 
+- Indication du bouton à appuyer
+- Fond d'écran avec personnages ligotés dans un donjon
 
 **Ce que l’interacteur entend :**
 - Musique d'ambiance sombre
@@ -42,6 +42,28 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #2 : Chambre des chutes
 
+## Scène #2 : Cinématique de départ
+
+![](../media/image/menu.png)
+
+**Ce que l’interacteur voit :**
+- Donjon sombre
+- Personnages ligotés à des chaises
+- Bombes avec nombres de vies
+
+**Ce que l’interacteur entend :**
+- Musique stridente
+- Respiration
+- Cri
+
+### Tableau des automatisations
+| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
+| -- | -- | -- | -- |
+|  Aucun (possibilitée d'appuyer sur un bouton précis pour sauter la cinematique)  |  Animation des personnages ligotés avec bombe   |  Musique stridente avec cri et respiration   | Lancement du premier mini jeu |
+
+
+## Scène #3 : Chambre des chutes
+ 
 ![](https://img.itch.zone/aW1nLzIyMDY4NjI2LnBuZw==/original/g2F1pB.png)
 
 **Ce que l’interacteur voit :**
@@ -63,6 +85,49 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #3 : Menu de victoire
 
+## Scène #4 : Cinématique joueur éliminé
+
+![](https://i.ytimg.com/vi/wYdoUoEOWrs/maxresdefault.jpg)
+
+**Ce que l’interacteur voit :**
+- Donjon sombre
+- Personnages ligotés à des chaises
+- Bombes avec nombres de vies
+
+**Ce que l’interacteur entend :**
+- Musique stridente
+- Respiration lente
+- Bruit de bip des bombes
+
+### Tableau des automatisations
+| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
+| -- | -- | -- | -- |
+|  Fin du mini jeu & joueur éliminé  |  Personnage perds une vie sur la bombe   |  Musique stridente avec respiration et bruit de bip  |  Aucun   |
+
+
+## Scène #5 : Jeu multijoueur - Exploration donjon
+![](https://img.freepik.com/photos-premium/murs-donjon-medieval-briques-pierre-torches-murs-portes-prison_159446-1628.jpg)
+ 
+**Ce que l’interacteur voit :**
+- Donjon sombre
+- Personnage avec bombes
+ 
+
+**Ce que l’interacteur entend :**
+- Musique stressante
+- Bruit de pas
+- Respiration forte
+
+ 
+### Tableau des actions
+| Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
+| -- | -- | -- | -- | -- |
+|  Pousse le JoyStick   |   Les joueurs se déplacent dans le donjon  |  Nous voyons le joueur avancés  |  Bruit de pas   |    |
+
+
+
+## Scène #6 : Menu de victoire / fin
+ 
 ![](https://t3.ftcdn.net/jpg/00/67/34/76/360_F_67347634_LYka8WgzyCQouxW17GS1wklXlnZcGDiR.jpg)
 
 **Ce que l’interacteur voit :**
