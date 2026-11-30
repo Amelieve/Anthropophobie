@@ -40,7 +40,6 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -- | -- | -- | -- | -- |
 |  Appuie   |   Tout le monde appuie en même temps sur la bouton indiqué  |  Le premier mini jeu se lance   |  Bruit de bip   |  Unity charge un mini-jeu aléatoire d'une liste   |
 
-## Scène #2 : Chambre des chutes
 
 ## Scène #2 : Cinématique de départ
 
@@ -82,8 +81,6 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | -- | -- | -- | -- | -- |
 |  Appuie   |   Le joueur vainceur doit appuyer sur un boutton pour recommencer le jeu  |  L'écran devient de plus en plus blanc jusqu'à revenir au menu de départ   |  Chants en coeur qui montent en crescendo   |  Unity charge la scène de départ et l'affiche dès que la transition se termine   |
 -->
-
-## Scène #3 : Menu de victoire
 
 ## Scène #4 : Cinématique joueur éliminé
 
