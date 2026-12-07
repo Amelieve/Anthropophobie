@@ -115,7 +115,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ![](https://img.freepik.com/photos-premium/murs-donjon-medieval-briques-pierre-torches-murs-portes-prison_159446-1628.jpg)
  
 **Ce que l’interacteur voit :**
-- L'écran est coupé en deux moitiés. Dans chaques ce trouvent un personnage au centre sur lequel la caméra est collée.
+- L'écran est coupé en deux moitiés. Dans chacuns se trouvent un personnage au centre sur lequel la caméra suit.
 - Donjon sombre (On ne peut pas voir l'entièreté de la carte)
 - Personnages avec bombes
 - Qu'une très petite partie de l'écran est éclairée.
