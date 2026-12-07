@@ -115,25 +115,31 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 ![](https://img.freepik.com/photos-premium/murs-donjon-medieval-briques-pierre-torches-murs-portes-prison_159446-1628.jpg)
  
 **Ce que l’interacteur voit :**
+- L'écran est coupé en deux moitiés. Dans chaques ce trouvent un personnage au centre sur lequel la caméra est collée.
 - Donjon sombre (On ne peut pas voir l'entièreté de la carte)
-- Une caméra commune pour tout les joueurs vue de haut
 - Personnages avec bombes
-- Qu'une très petite partie de l'écran est éclairée.à
+- Qu'une très petite partie de l'écran est éclairée.
 - Les personnages ont tous une petite lanterne qui illumine leurs allentours
 - Les joueurs peuvent trouver des torches murales éteintes qu'ils peuvent allumer à la colision avec leur torche.
-- Le compteur de temps est invisible dans ce mini jeu mais il utilise le même son que celui dans les autres mini jeux. Le joueur peut donc comprendre qu'il est etout de même appliqué mais il ne peut pas garder un oeil sur celui-ci. Il ne s'affiche qu'au début du mini jeu, son oppacité descend drastiquement vite après 5 secondes du départ du mini jeu.
+- Le compteur de temps est invisible dans ce mini jeu mais il utilise le même son que celui dans les autres mini jeux. Le joueur peut donc comprendre qu'il est tout de même appliqué mais il ne peut pas garder un oeil sur celui-ci. Il ne s'affiche qu'au début du mini jeu, son oppacité descend drastiquement après 5 secondes du départ du mini jeu.
 
 **Ce que l’interacteur entend :**
 - Bruits de courant d'air et bruits sourds
 - Bruit de pas et respiration forte des personnages
 - Un décompte qui indique aux joueurs le temps restant au mini jeu
 
- <!-- À TERMINER
+
 ### Tableau des actions
 | Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
 | -- | -- | -- | -- | -- |
-|  Pousse le JoyStick   |   Les joueurs se déplacent dans le donjon  |  Nous voyons le joueur avancer  |  Bruits de pas   |    |
--->
+|  Pousse le JoyStick   |   Les joueurs se déplacent dans le donjon  |  Nous voyons le joueur bouger de gauche à droite  |  Bruits de pas   |  Le joueur découvre la zone dans laquelle son personnage se trouve.  |
+|  Appuie sur le boutton *A*   |   Le personnage du joueur saute  |  Nous voyons le personnage sauter  |  Bruit de pas au saut et bruit de pas à l'attérissage   |  Le joueur progresse dans le niveau. Il peut aussi allumer des torches de cette manière.  |
+
+### Tableau des automatisations
+| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
+| -- | -- | -- | -- |
+|  Début du mini jeu.  |  Un titre au milieu de l'écran indique "*TROUVEZ LES SORTIES*".  |  Décompte qui résonne de plus en plus.  |  Les joueurs peuvent commencer le mini jeu.   |
+
 
 
 ## Scène #6 : Menu de victoire / fin
