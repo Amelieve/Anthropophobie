@@ -1,5 +1,22 @@
 # Esthétique
+<br>
 
+## Normes esthétiques
+
+![Palette de couleurs](img/palettecouleur.png)
+<br>
+<br>
+![Textures](img/texture.png)
+<br>
+Textures métaliques pour les murs et du béton pour le plancher. Textures froides et lisses.
+<br>
+<br>
+![Typographies](img/typo.png)
+<br>
+Police principale pour les gros titres/minuterie. Police secondaire pour les explication et indications.
+<br>
+
+## Menu 
 
 ...
 
