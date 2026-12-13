@@ -5,6 +5,8 @@
 
 ![Palette de couleurs](img/palettecouleur.png)
 <br>
+Palette de couleurs passant du brun au rouge bourgogne rappelant les couleurs du sang séché.
+<br>
 <br>
 ![Textures](img/texture.png)
 <br>
