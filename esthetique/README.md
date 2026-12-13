@@ -22,7 +22,7 @@ Police principale pour les gros titres/minuterie. Police secondaire pour les exp
 
 ![Menu d'acceuil](img/menu_1_final.png)
 <br>
-Menu d'acceuil avec 4 chaises pour démontrer les 4 joueurs.
+Menu d'acceuil avec 4 chaises pour démontrer les 4 joueurs. Dos-à-dos pour littéralement mettre les joueurs les uns contre les autres ou pour donner une formation de soutien d'équipe, libre à interprétation.
 <br>
 <br>
 ![Menu de sélection de personnage](img/char_menu.png)
