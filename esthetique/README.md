@@ -33,6 +33,14 @@ Menu d'acceuil avec 4 chaises pour démontrer les 4 joueurs.
 La grosse carte sur la gauche indique le joueur avec le plus de point.
 <br>
 
+## Mini-jeu 
+
+![Mini-jeu](img/ui_tuile.png)
+<br>
+L'écran est divisé en 4 laissant un coin par joueur. La minuterie en haut au centre indique le temps restant à la partie. Le 'pouvoir' spécifique au mini-jeu sera indiqué sous la minuterie.   
+Les joueurs auront leur coin de l'écran avec leur *cooldowns* propre à chacun permettant de mieux se différencier.
+<br>
+<br>
 
 ...
 
