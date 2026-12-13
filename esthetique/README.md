@@ -42,6 +42,19 @@ Les joueurs auront leur coin de l'écran avec leur *cooldowns* propre à chacun 
 <br>
 <br>
 
+## Personnages 
+
+![Têtes des personnages](img/perso_tete.png)
+<br>
+4 options de tête différentes pour chacun des joueurs. Les visages sont cachés pour donner un effet de *kidnapping*.
+<br>
+<br>
+![Corps des personnages](img/corps.png)
+<br>
+*Low poly* mais quand même un peu détaillé pas complètement cubique. Pour les vêtements, quelque chose de sale et un peu déchiré.
+<br>
+<br>
+
 ...
 
 <iframe width="560" height="315"
