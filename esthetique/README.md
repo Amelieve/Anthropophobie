@@ -30,7 +30,7 @@ Menu d'acceuil avec 4 chaises pour démontrer les 4 joueurs.
 <br>
 ![Tableau de classement](img/leaderboard.png)
 <br>
-La grosse carte sur la gauche indique le joueur avec le plus de point.
+Tableau de classement de fin de partie. La grosse carte sur la gauche indique le joueur avec le plus de point.
 <br>
 
 ## Mini-jeu 
