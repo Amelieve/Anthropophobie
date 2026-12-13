@@ -56,6 +56,7 @@ Les joueurs auront leur coin de l'écran avec leur *cooldowns* propre à chacun 
 *Low poly* mais quand même un peu détaillé pas complètement cubique. Pour les vêtements, quelque chose de sale et un peu déchiré.
 <br>
 <br>
+![Explosif](img/bombe.png)
 
 ...
 
