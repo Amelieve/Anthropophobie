@@ -24,7 +24,7 @@
 - Blender
 
 ## Synoptique
-![Synoptique](../media/image/schema_branchements.png)
+![Synoptique](https://raw.githubusercontent.com/Amelieve/Anthropophobie/main/media/image/schema_branchements.png)
 
 ## Plans
 ### Schema 2D
