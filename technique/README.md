@@ -19,11 +19,12 @@
 
 
 ## Logiciels
-Godot
-Reaper
-Blender
+- Godot
+- Reaper
+- Blender
 
 ## Synoptique
+![](/media/image/)
 
 ## Plans
 
