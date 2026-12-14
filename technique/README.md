@@ -24,7 +24,7 @@
 - Blender
 
 ## Synoptique
-![Synoptique](/media/image/schema_branchements.png)
+![Synoptique](./schema_branchements.png)
 
 ## Plans
 ### Schema 2D
