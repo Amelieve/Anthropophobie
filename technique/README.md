@@ -24,13 +24,13 @@
 - Blender
 
 ## Synoptique
-![](/media/image/schema_branchements.png)
+![](../media/image/schema_branchements.png)
 
 ## Plans
 ### Schema 2D
-![](/media/image/schema_installation.png)
+![](../media/image/schema_installation.png)
 ### Vue de face
-![](/media/image/installation_face.png)
+![](../media/image/installation_face.png)
 ### Vue perspective
-![](/media/image/installation_perspective.png)
+![](../media/image/installation_perspective.png)
 
