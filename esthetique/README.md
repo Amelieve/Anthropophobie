@@ -68,6 +68,7 @@ Les joueurs auront leur coin de l'écran avec leur *cooldowns* propre à chacun 
 | Bruit metalique | Fin du mini jeu | [Bruit metal](/media/sons/mur_metal.wav) |
 | Bruit pousser | Quand un joueur pousse un autre | [Bruit pousser](/media/sons/pousser.wav) |
 
+
 ...
 
 <iframe width="560" height="315"
