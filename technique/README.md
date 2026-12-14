@@ -24,11 +24,11 @@
 - Blender
 
 ## Synoptique
-![](/media/image/)
+![](/media/image/schema_branchements.png)
 
 ## Plans
-
-<!--
-Plans d'implantation 2D et 3D
--->
+### Vue de face
+![](/media/image/installation_face.png)
+### Vue perspective
+![](/media/image/installation_perspective.png)
 
