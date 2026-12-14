@@ -58,6 +58,16 @@ Les joueurs auront leur coin de l'écran avec leur *cooldowns* propre à chacun 
 <br>
 ![Explosif](img/bombe.png)
 
+## Sons 
+
+| Son | Quand il joue | Écoute |
+| -- | -- | -- |
+| Musique de fond | En boucle pendant le mini jeu |  |
+| Bruit d'interaction dans le menu | Quand un joueur appuie dans le menu |  |
+| Bruit de pas | Quand un joueur marche dans le jeu |  |
+| Bruit metalique | Fin du mini jeu |  |
+| Bruit pousser | Quand un joueur pousse un autre |  |
+
 ...
 
 <iframe width="560" height="315"
