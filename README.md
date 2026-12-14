@@ -7,7 +7,7 @@ Ce site présente la faisabilité d'un *concept d'expérience multimédia* prés
 - Amélie Veilleux : Programmation
 - Mateo Rodriguez Fontaine : Programmation
 - Delphine Gagnon : Esthétique
-- Felippe
+- Felippe Sousa : Technique
 
 ## Résumé du projet
 
